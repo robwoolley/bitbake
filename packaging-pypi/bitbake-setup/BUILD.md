@@ -26,7 +26,7 @@ BB_SKIP_PYPI_TESTS=no bin/bitbake-selftest -v bb.tests.setup.PyPIPackagingTest
 To create the development sandbox run:
 ```bash
 packaging-pypi/bitbake-setup/package-bitbake-setup.py
-cd packaging_workspace
+cd packaging-workspace
 ```
 
 ### Building the package

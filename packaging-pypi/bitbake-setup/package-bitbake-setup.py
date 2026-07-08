@@ -12,7 +12,7 @@ def create_packaging_workspace(directory):
         workspace_dir = Path(directory)
     else:
         # This script is located in packaging-pypi/bitbake-setup/package-bitbake-setup.py
-        workspace_dir = Path(__file__).parents[2] / "packaging_workspace"
+        workspace_dir = Path(__file__).parents[2] / "packaging-workspace"
 
     if not workspace_dir.exists():
         logging.debug(f"Created packaging workspace at: {workspace_dir}")
