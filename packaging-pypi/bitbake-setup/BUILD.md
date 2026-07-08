@@ -29,6 +29,23 @@ packaging-pypi/bitbake-setup/package-bitbake-setup.py
 cd packaging-workspace
 ```
 
+### Updating the vendored modules
+
+You may use the Python vendoring module to update the vendored modules. Its configuration can be found in the pyproject.toml under the tool.vendoring section.
+
+This information includes:
+- the destination directory where the vendored modules are stored (e.g. lib/bb/_vendor)
+- the module names and versions to vendor are found in the requirements file vendor.txt
+- the namespace to place the modules in (eg. bb._vendor)
+- the patches to apply to the pristine source code (eg. vendor/patches)
+
+To run the tool you may install it from pypi and run it from the top-level directory.
+
+```bash
+python3 -m pip install vendoring
+vendoring sync .
+```
+
 ### Building the package
 
 To install the development tools manually run:
