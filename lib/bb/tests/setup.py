@@ -764,9 +764,9 @@ class PyPIPackagingTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         """Build wheel once for all tests in this class."""
-        # Locate contrib/pypi directory
+        # Locate packaging-pypi/bitbake-setup directory
         cls.pypi_dir = os.path.abspath(
-            os.path.join(os.path.dirname(__file__), '..', '..', '..', 'contrib', 'pypi')
+            os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packaging-pypi', 'bitbake-setup')
         )
 
         # Check for required build tools

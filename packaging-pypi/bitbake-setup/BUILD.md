@@ -9,7 +9,7 @@
 
 To lint the `bitbake-setup` pypi packaging, run the ruff tool.
 ```bash
-ruff check bin/bitbake-setup contrib/pypi
+ruff check bin/bitbake-setup packaging-pypi/bitbake-setup
 ```
 
 The steps to build and test the `bitbake-setup` pypi packaging have been automated with the `bitbake-selftest` tool.  This tool automatically creates a Python virtual environment for you.
@@ -25,7 +25,7 @@ BB_SKIP_PYPI_TESTS=no bin/bitbake-selftest -v bb.tests.setup.PyPIPackagingTest
 
 To create the development sandbox run:
 ```bash
-contrib/pypi/package-bitbake-setup.py
+packaging-pypi/bitbake-setup/package-bitbake-setup.py
 cd packaging_workspace
 ```
 

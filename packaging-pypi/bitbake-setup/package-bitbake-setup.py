@@ -11,7 +11,7 @@ def create_packaging_workspace(directory):
     if len(directory or "") > 0:
         workspace_dir = Path(directory)
     else:
-        # This script is located in contrib/pypi/package-bitbake-setup.py
+        # This script is located in packaging-pypi/bitbake-setup/package-bitbake-setup.py
         workspace_dir = Path(__file__).parents[2] / "packaging_workspace"
 
     if not workspace_dir.exists():
@@ -22,9 +22,9 @@ def create_packaging_workspace(directory):
 
     # Copy packaging files to the workspace
     files_to_copy = [
-        "contrib/pypi/pyproject.toml",
-        "contrib/pypi/README.md",
-        "contrib/pypi/LICENSE",
+        "packaging-pypi/bitbake-setup/pyproject.toml",
+        "packaging-pypi/bitbake-setup/README.md",
+        "packaging-pypi/bitbake-setup/LICENSE",
         "LICENSE.MIT",
         "LICENSE.GPL-2.0-only"
     ]
